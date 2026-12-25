@@ -1,6 +1,6 @@
 {
   "name": "@mohmad-dev/egypt-id-js",
-  "version": "1.10.0",
+  "version": "1.11.0",
   "description": "Zero-dependency TypeScript parser and validator for 14-digit Egyptian National IDs (birth date, century, governorates, gender, age).",
   "keywords": [
     "egypt",
@@ -34,18 +34,12 @@
     }
   },
   "files": [
-    "dist",
-    "README.md",
-    "LICENSE"
+    "dist"
   ],
-  "publishConfig": {
-    "access": "public"
-  },
   "scripts": {
     "build": "tsup src/index.ts --format esm,cjs --dts --clean",
     "test": "vitest run",
-    "typecheck": "tsc --noEmit",
-    "prepublishOnly": "npm run typecheck && npm run test && npm run build"
+    "typecheck": "tsc --noEmit"
   },
   "engines": {
     "node": ">=18"
