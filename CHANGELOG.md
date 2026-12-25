@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.10.0 — 2026-12-25
+
+- Add `isAdult(id, minAge?, referenceDate?)` helper that returns whether the holder of a valid Egyptian National ID is at least `minAge` years old (default `18`), or `false` instead of throwing when the ID is invalid. Thanks @MikeiasYuri for this contribution in PR #23!
+
 ## v1.9.0 — 2026-12-25
 
 - Add `getGender(id, referenceDate?)` helper that returns `'male' | 'female'` for a valid Egyptian National ID, or `null` instead of throwing when the ID is invalid. Thanks @MikeiasYuri for this contribution in PR #21!
