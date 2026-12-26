@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.12.0 — 2026-12-26
+
+- Add `isBirthdayToday(id, referenceDate?)` helper that returns whether a valid Egyptian National ID holder's birthday falls on the reference UTC calendar day (observing Feb 29 birthdays on Mar 1 in non-leap years), or `null` instead of throwing when the ID or reference date is invalid. Thanks @stefanraito for this contribution in PR #27!
+
 ## v1.11.0 — 2026-12-26
 
 - Add `getDaysUntilNextBirthday(id, referenceDate?)` helper that returns the number of UTC calendar days until the next birthday for a valid Egyptian National ID (observing Feb 29 birthdays on Mar 1 in non-leap years), or `null` instead of throwing when the ID or reference date is invalid. Thanks @senarais for this contribution in PR #25!
