@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.14.0 — 2026-12-26
+
+- Add `getNextBirthdayAge(id, referenceDate?)` helper that returns the age a valid Egyptian National ID holder turns on their next UTC birthday (the age they turn that day on the birthday itself, observing Feb 29 birthdays on Mar 1 in non-leap years), or `null` instead of throwing when the ID or reference date is invalid. Thanks @ShahadatTest for this contribution in PR #31!
+
 ## v1.13.0 — 2026-12-26
 
 - Add `getNextBirthdayDate(id, referenceDate?)` helper that returns the next birthday of a valid Egyptian National ID holder as a `yyyy-mm-dd` UTC date (the reference day itself on the birthday, observing Feb 29 birthdays on Mar 1 in non-leap years), or `null` instead of throwing when the ID or reference date is invalid. Thanks @karabarez for this contribution in PR #29!
